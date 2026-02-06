@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background">#FFF5E6D3</color>
+    <color name="primary">#FF8B4513</color>
+    <color name="accent">#FFFF6B35</color>
+    <color name="text_primary">#FF3C2414</color>
+    <color name="hole_color">#FF654321</color>
+    <color name="mole_color">#FF4A4A4A</color>
+    <color name="golden_mole">#FFFFD700</color>
+    <color name="bad_mole">#FFFF0000</color>
+    <color name="combo_color">#FF00AA00</color>
+</resources>
